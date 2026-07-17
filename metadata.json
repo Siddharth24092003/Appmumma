@@ -1,0 +1,6 @@
+{
+  "name": "Mumma Companion AI",
+  "description": "A caring, voice-first Hindi companion for Indian mothers and elderly people to track meals, medicines, water, exercises, and health reports with direct caregiver syncing.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
